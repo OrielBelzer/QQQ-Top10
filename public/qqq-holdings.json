@@ -1,87 +1,92 @@
 {
   "source": "schwab",
-  "asOfClose": "11/27/2026",
-  "fetchedAtUtc": "2026-11-30T14:07:04.238933Z",
+  "asOfClose": "12/01/2026",
+  "fetchedAtUtc": "2026-12-01T21:42:45.173278Z",
   "holdings": [
     {
       "symbol": "AAPL",
       "name": "Apple Inc",
-      "weightPct": 9.18
+      "weightPct": 9.03
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft Corp",
-      "weightPct": 6.44
+      "weightPct": 6.32
     },
     {
       "symbol": "NVDA",
       "name": "NVIDIA Corp",
-      "weightPct": 6.37
+      "weightPct": 6.26
     },
     {
       "symbol": "AMZN",
       "name": "Amazon.com Inc",
-      "weightPct": 4.67
+      "weightPct": 4.73
     },
     {
       "symbol": "TSLA",
       "name": "Tesla Inc",
-      "weightPct": 3.53
+      "weightPct": 3.63
     },
     {
       "symbol": "MU",
       "name": "Micron Technology Inc",
-      "weightPct": 3.32
+      "weightPct": 3.48
     },
     {
       "symbol": "AMD",
       "name": "Advanced Micro Devices Inc",
-      "weightPct": 3.24
+      "weightPct": 3.3
     },
     {
       "symbol": "META",
       "name": "Meta Platforms Inc Class A",
-      "weightPct": 3.21
+      "weightPct": 3.23
     },
     {
       "symbol": "WMT",
       "name": "Walmart Inc",
-      "weightPct": 3.13
+      "weightPct": 3.08
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet Inc Class A",
-      "weightPct": 2.84
+      "weightPct": 2.78
     },
     {
       "symbol": "SPCX",
       "name": "Space Exploration Technologies Corp Clas...",
-      "weightPct": 2.67
+      "weightPct": 2.73
     },
     {
       "symbol": "GOOG",
       "name": "Alphabet Inc Class C",
-      "weightPct": 2.65
+      "weightPct": 2.6
     },
     {
       "symbol": "AVGO",
       "name": "Broadcom Inc",
-      "weightPct": 2.53
+      "weightPct": 2.56
     },
     {
       "symbol": "COST",
       "name": "Costco Wholesale Corp",
-      "weightPct": 2.35
+      "weightPct": 2.32
     },
     {
       "symbol": "PLTR",
       "name": "Palantir Technologies Inc Ordinary Share...",
-      "weightPct": 1.84
+      "weightPct": 1.89
     },
     {
       "symbol": "CSCO",
       "name": "Cisco Systems Inc",
-      "weightPct": 1.81
+      "weightPct": 1.82
+    },
+    {
+      "symbol": "INTC",
+      "name": "Intel Corp",
+      "weightPct": 1.44
     },
     {
       "symbol": "PANW",
@@ -89,19 +94,14 @@
       "weightPct": 1.42
     },
     {
-      "symbol": "INTC",
-      "name": "Intel Corp",
-      "weightPct": 1.4
+      "symbol": "TXN",
+      "name": "Texas Instruments Inc",
+      "weightPct": 1.23
     },
     {
       "symbol": "AMGN",
       "name": "Amgen Inc",
-      "weightPct": 1.24
-    },
-    {
-      "symbol": "AMAT",
-      "name": "Applied Materials Inc",
-      "weightPct": 1.21
+      "weightPct": 1.22
     }
   ]
 }
