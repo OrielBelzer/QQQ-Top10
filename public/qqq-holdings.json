@@ -1,7 +1,7 @@
 {
   "source": "schwab",
   "asOfClose": "",
-  "fetchedAtUtc": "2026-12-08T14:43:53.891334Z",
+  "fetchedAtUtc": "2026-12-09T17:07:39.396352Z",
   "holdings": [
     {
       "symbol": "AAPL",
@@ -99,8 +99,8 @@
       "weightPct": 1.22
     },
     {
-      "symbol": "TXN",
-      "name": "Texas Instruments Inc",
+      "symbol": "AMGN",
+      "name": "Amgen Inc",
       "weightPct": 1.21
     }
   ]
