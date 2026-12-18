@@ -1,106 +1,106 @@
 {
   "source": "schwab",
-  "asOfClose": "12/16/2026",
-  "fetchedAtUtc": "2026-12-17T10:14:42.668356Z",
+  "asOfClose": "12/17/2026",
+  "fetchedAtUtc": "2026-12-18T09:54:54.979065Z",
   "holdings": [
     {
       "symbol": "AAPL",
       "name": "Apple Inc",
-      "weightPct": 8.56
+      "weightPct": 8.36
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft Corp",
-      "weightPct": 5.61
+      "weightPct": 5.5
     },
     {
       "symbol": "NVDA",
       "name": "NVIDIA Corp",
-      "weightPct": 5.14
+      "weightPct": 5.21
     },
     {
       "symbol": "AMZN",
       "name": "Amazon.com Inc",
-      "weightPct": 4.84
+      "weightPct": 4.74
     },
     {
       "symbol": "MU",
       "name": "Micron Technology Inc",
-      "weightPct": 4.15
-    },
-    {
-      "symbol": "META",
-      "name": "Meta Platforms Inc Class A",
-      "weightPct": 3.5
-    },
-    {
-      "symbol": "TSLA",
-      "name": "Tesla Inc",
-      "weightPct": 3.44
+      "weightPct": 4.39
     },
     {
       "symbol": "AMD",
       "name": "Advanced Micro Devices Inc",
+      "weightPct": 3.59
+    },
+    {
+      "symbol": "META",
+      "name": "Meta Platforms Inc Class A",
+      "weightPct": 3.54
+    },
+    {
+      "symbol": "TSLA",
+      "name": "Tesla Inc",
       "weightPct": 3.35
     },
     {
       "symbol": "SPCX",
       "name": "Space Exploration Technologies Corp Clas...",
-      "weightPct": 3.16
+      "weightPct": 3.06
     },
     {
       "symbol": "AVGO",
       "name": "Broadcom Inc",
-      "weightPct": 2.98
+      "weightPct": 3.01
     },
     {
       "symbol": "WMT",
       "name": "Walmart Inc",
-      "weightPct": 2.89
+      "weightPct": 2.81
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet Inc Class A",
-      "weightPct": 2.76
+      "weightPct": 2.74
     },
     {
       "symbol": "GOOG",
       "name": "Alphabet Inc Class C",
-      "weightPct": 2.56
+      "weightPct": 2.54
     },
     {
       "symbol": "CSCO",
       "name": "Cisco Systems Inc",
-      "weightPct": 2.31
+      "weightPct": 2.29
     },
     {
       "symbol": "COST",
       "name": "Costco Wholesale Corp",
-      "weightPct": 2.22
+      "weightPct": 2.18
     },
     {
       "symbol": "PLTR",
       "name": "Palantir Technologies Inc Ordinary Share...",
-      "weightPct": 2.02
+      "weightPct": 2.04
     },
     {
       "symbol": "PANW",
       "name": "Palo Alto Networks Inc",
-      "weightPct": 1.77
+      "weightPct": 1.8
     },
     {
       "symbol": "INTC",
       "name": "Intel Corp",
-      "weightPct": 1.33
+      "weightPct": 1.37
     },
     {
       "symbol": "AMGN",
       "name": "Amgen Inc",
-      "weightPct": 1.24
+      "weightPct": 1.22
     },
     {
-      "symbol": "NFLX",
-      "name": "Netflix Inc",
+      "symbol": "TXN",
+      "name": "Texas Instruments Inc",
       "weightPct": 1.21
     }
   ]
