@@ -1,92 +1,92 @@
 {
   "source": "schwab",
-  "asOfClose": "12/29/2026",
-  "fetchedAtUtc": "2026-12-30T11:00:34.395725Z",
+  "asOfClose": "12/30/2026",
+  "fetchedAtUtc": "2026-12-31T11:22:16.882773Z",
   "holdings": [
     {
       "symbol": "AAPL",
       "name": "Apple Inc",
-      "weightPct": 7.53
+      "weightPct": 7.51
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft Corp",
-      "weightPct": 5.2
+      "weightPct": 5.18
     },
     {
       "symbol": "NVDA",
       "name": "NVIDIA Corp",
-      "weightPct": 5.13
+      "weightPct": 5.14
     },
     {
       "symbol": "AMZN",
       "name": "Amazon.com Inc",
-      "weightPct": 4.45
+      "weightPct": 4.46
     },
     {
       "symbol": "AVGO",
       "name": "Broadcom Inc",
-      "weightPct": 4.26
+      "weightPct": 4.34
     },
     {
       "symbol": "META",
       "name": "Meta Platforms Inc Class A",
-      "weightPct": 3.66
+      "weightPct": 3.63
     },
     {
       "symbol": "SPCX",
       "name": "Space Exploration Technologies Corp Clas...",
-      "weightPct": 3.54
-    },
-    {
-      "symbol": "TSLA",
-      "name": "Tesla Inc",
-      "weightPct": 3.49
-    },
-    {
-      "symbol": "MU",
-      "name": "Micron Technology Inc",
-      "weightPct": 3.46
+      "weightPct": 3.53
     },
     {
       "symbol": "AMD",
       "name": "Advanced Micro Devices Inc",
-      "weightPct": 3.45
+      "weightPct": 3.48
+    },
+    {
+      "symbol": "TSLA",
+      "name": "Tesla Inc",
+      "weightPct": 3.43
+    },
+    {
+      "symbol": "MU",
+      "name": "Micron Technology Inc",
+      "weightPct": 3.41
     },
     {
       "symbol": "WMT",
       "name": "Walmart Inc",
-      "weightPct": 3.02
+      "weightPct": 3.01
     },
     {
       "symbol": "ANT",
       "name": "Anthropic, PBC Ordinary Shares - Class A",
-      "weightPct": 2.95
+      "weightPct": 2.9
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet Inc Class A",
-      "weightPct": 2.59
+      "weightPct": 2.57
     },
     {
       "symbol": "GOOG",
       "name": "Alphabet Inc Class C",
-      "weightPct": 2.42
+      "weightPct": 2.4
     },
     {
       "symbol": "CSCO",
       "name": "Cisco Systems Inc",
-      "weightPct": 2.28
+      "weightPct": 2.27
     },
     {
       "symbol": "PLTR",
       "name": "Palantir Technologies Inc Ordinary Share...",
-      "weightPct": 2.08
+      "weightPct": 2.07
     },
     {
       "symbol": "COST",
       "name": "Costco Wholesale Corp",
-      "weightPct": 2.02
+      "weightPct": 2.03
     },
     {
       "symbol": "PANW",
@@ -96,11 +96,11 @@
     {
       "symbol": "INTC",
       "name": "Intel Corp",
-      "weightPct": 1.31
+      "weightPct": 1.35
     },
     {
-      "symbol": "NFLX",
-      "name": "Netflix Inc",
+      "symbol": "TXN",
+      "name": "Texas Instruments Inc",
       "weightPct": 1.17
     }
   ]
